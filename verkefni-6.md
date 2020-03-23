@@ -5,3 +5,8 @@
       1.  1. npn transistor leyfir orku að fara i gegnum n-svæðin eftir hversu morg orka er i p-svæðinu
           1. pnp transistor gerir efugt ef það er orka i n-svæðinu þa kemst ekki orka i gegnum p-svæðin
    1. [https://www.tinkercad.com/things/ayypN4mYHRC](https://www.tinkercad.com/things/ayypN4mYHRC)
+   1. 1. til að setja inn hversu mikil orka fer í base pinnan af npn transistorinum sem stjórnar hraðanum
+      1. 1. viðnám sér um að ekki of mikil orka fer i npn pinnan
+         1. transistorin stjórnar hversu mikil orka kemst i motorinn
+         1. dioðan sér um að orkan fari í rétta átt
+   1. kemur þegar arduio settið er raddað heim
