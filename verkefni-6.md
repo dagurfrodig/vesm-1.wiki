@@ -9,4 +9,6 @@
       1. 1. viðnám sér um að ekki of mikil orka fer i npn pinnan
          1. transistorin stjórnar hversu mikil orka kemst i motorinn
          1. dioðan sér um að orkan fari í rétta átt
-   1. kemur þegar arduio settið er raddað heim
+   1. kemur þegar arduino settið er reddað heim
+1. 1. 1. 
+      1. kemur þegar arduino settið er reddað heim
