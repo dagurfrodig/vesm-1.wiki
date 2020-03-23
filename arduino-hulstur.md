@@ -1,7 +1,7 @@
-
 #dagur fróði guðmundson
 þetta á að vera hulstur fyrir arduino
 tinkercad var notað fyrir hönnun
 ![](https://github.com/dagurfrodig/vesm-1/blob/master/arduino%20-1-2.PNG)
 ![](https://github.com/dagurfrodig/vesm-1/blob/master/vesm-1-1.PNG)
-[3d model](https://github.com/dagurfrodig/vesm-1/blob/master/arduino%20case%20dfg%20(1).stl)
+[3d modelið](https://github.com/dagurfrodig/vesm-1/blob/master/arduino%20case%20dfg%20(1).stl)
+![](https://github.com/dagurfrodig/vesm-1/blob/master/WIN_20200308_15_14_33_Pro.jpg)
