@@ -8,3 +8,4 @@ mikilvægu hlutirnir með þetta hulstur eru að hafa aðgang að reset takkanum
 ![](https://github.com/dagurfrodig/vesm-1/blob/master/WIN_20200308_15_14_33_Pro.jpg)
 það þurfti að bræða pinnan með hárblásara svo ekki prenta endana þeir eru virka ekki 
 ![her er það opið](https://github.com/dagurfrodig/vesm-1/blob/master/WIN_20200308_15_14_38_Pro.jpg)
+![](https://github.com/dagurfrodig/vesm-1/blob/master/WIN_20200308_15_14_44_Pro.jpg)
