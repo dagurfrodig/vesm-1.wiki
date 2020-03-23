@@ -10,5 +10,5 @@
          1. transistorin stjórnar hversu mikil orka kemst i motorinn
          1. dioðan sér um að orkan fari í rétta átt
    1. kemur þegar arduino settið er reddað heim
-1. 1. 1. 
+1. 1. 1. [https://www.tinkercad.com/things/a0acgCCHuIr](https://www.tinkercad.com/things/a0acgCCHuIr)
       1. kemur þegar arduino settið er reddað heim
