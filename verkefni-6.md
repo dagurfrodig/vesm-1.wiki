@@ -18,3 +18,5 @@
       1. 1. dc mótorar eru bestir fyrir drifmótorar fyrir vémenni
          1. skrefmótor eru gíðir fyrir nákvemni og hraðastórn
          1. stýrimótorar eru mjög nákvemnir eða hægt að velja hraða
+      1. mótorinn snýst að 90 gráða punkti eða hlutlausan stað hversu mikið hann snýst fer eftir hversu langt frá 
+          hlutlausa punktinum hann er
