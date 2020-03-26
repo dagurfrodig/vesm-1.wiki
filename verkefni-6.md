@@ -12,4 +12,9 @@
    1. kemur þegar arduino settið er reddað heim
 1. 1. 1. [https://www.tinkercad.com/things/a0acgCCHuIr](https://www.tinkercad.com/things/a0acgCCHuIr)
       1. kemur þegar arduino settið er reddað heim
-   1. 1. 
+   1. 1. svo að orkan sé stöðug
+      1. rafþéttir geyma ekki eins mikla örku og munu ekka gefa út total jafn mikið og batterí en gefa miklu meiri orku út 
+         á sama tíma ,batterí nota efnahvarf meðan rafþéttur nota rafsvið
+      1. 1. dc mótorar eru bestir fyrir drifmótorar fyrir vémenni
+         1. skrefmótor eru gíðir fyrir nákvemni og hraðastórn
+         1. stýrimótorar eru mjög nákvemnir eða hægt að velja hraða
