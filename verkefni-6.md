@@ -12,3 +12,4 @@
    1. kemur þegar arduino settið er reddað heim
 1. 1. 1. [https://www.tinkercad.com/things/a0acgCCHuIr](https://www.tinkercad.com/things/a0acgCCHuIr)
       1. kemur þegar arduino settið er reddað heim
+   1. 1. 
