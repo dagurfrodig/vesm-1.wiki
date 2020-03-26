@@ -16,7 +16,9 @@
       1. rafþéttir geyma ekki eins mikla örku og munu ekka gefa út total jafn mikið og batterí en gefa miklu meiri orku út 
          á sama tíma ,batterí nota efnahvarf meðan rafþéttur nota rafsvið
       1. 1. dc mótorar eru bestir fyrir drifmótorar fyrir vémenni
-         1. skrefmótor eru gíðir fyrir nákvemni og hraðastórn
-         1. stýrimótorar eru mjög nákvemnir eða hægt að velja hraða
+         1. skrefmótor eru góðir fyrir nákvemni og hraðastórn
+         1. stýrimótorar eru mjög nákvemnir eða hægt að velja hraða, þeir eru notaðir í matgreiðslu þar sem tólin þurfa að      
+            vera sterk fyrst þua fara ígegnum mjög há hita og háþrístings hreinsun þeir eru líka notaðir þar sem þarf að 
+            gera eitthvað oft og nákvæmt
       1. mótorinn snýst að 90 gráða punkti eða hlutlausan stað hversu mikið hann snýst fer eftir hversu langt frá 
           hlutlausa punktinum hann er
