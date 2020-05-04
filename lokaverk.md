@@ -16,3 +16,6 @@
 1. 1. map(sensorValue, 0, 1023, 0, 255)); sensorvalue er inntak tölur 1 og 2 er inntakstölurnar sem er gert þannig að 
       fjarlegð þeirra er sambærileg fjarlægð tölu 3 og 4 sem er framleiðslu tölurnar og ástæðan 0-255 er að led tekur inn 
       8-bit 
+1. 1. 
+   1. hversu lengi það bíður með að byrja
+1. 1. 
