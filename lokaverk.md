@@ -1,3 +1,5 @@
+ég veit ekki af hverju þú vildir tengla allt þetta er part af projects sveo ég veit ekki leið til að gefa þér tengla á mitt er með video en þu munt þurfa niðurhlaða
+
 1. 1. þetta er 5v aflgjava sem stjórnar hversu morg volt eru nötuð en muna þarf að það tekur minnsta kosti 2 volt í burtu 
       svo 7 volt inn er það minnsta sem maaður þarf en maður getur sett inn alt að 20 volt og samt fá 5 volt
    1. gagnapinni 13 er tengdur L LEDinu 
@@ -9,6 +11,8 @@
    1. [video, you will have to download due to github limitations](https://github.com/dagurfrodig/vesm-1/blob/master/Circuits%20Pushbutton%20(Digital%20Input)%20_%20Tinkercad%20-%20Google%20Chrome%202020-05-04%2012-38-38.mp4)
 1. 1. adc breytir 10-bit 0-1023 í digital volt 0v-5v
    1. það mundi virka fyrst að analog pinnar geta unnið sem digital pinnar
-1. 1. baud þýðir bits per second og stjórnar hversu hratt serial monitor fær skilaboð ef þú breyir tölunni hægiru eða gerir 
-      það hraðar 
-1. 1. 
+1. 1. baud þýðir bits per second og stjórnar hversu hratt serial monitor fær skilaboð ef þú breyir tölunni hægiru eða 
+      gerir það hraðar 
+1. 1. map(sensorValue, 0, 1023, 0, 255)); sensorvalue er inntak tölur 1 og 2 er inntakstölurnar sem er gert þannig að 
+      fjarlegð þeirra er sambærileg fjarlægð tölu 3 og 4 sem er framleiðslu tölurnar og ástæðan 0-255 er að led tekur inn 
+      8-bit 
