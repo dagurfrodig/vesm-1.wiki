@@ -6,4 +6,5 @@
       digital
 1. 1. ljósið mundi vera alltaf á 
    1. ef viðnámið er ekki þá er pin 2 ekki að skynja neitt svo rafmgns truflanir geta fiktað i pinnanum
-   1. [Circuits Pushbutton (Digital Input) _ Tinkercad - Google Chrome 2020-05-04 12-38-38.mp4](Circuits Pushbutton (Digital Input) _ Tinkercad - Google Chrome 2020-05-04 12-38-38.mp4)
+   1. [video, you will have to download due to github limitations](https://github.com/dagurfrodig/vesm-1/blob/master/Circuits%20Pushbutton%20(Digital%20Input)%20_%20Tinkercad%20-%20Google%20Chrome%202020-05-04%2012-38-38.mp4)
+1. 1. 
