@@ -16,6 +16,10 @@
 1. 1. map(sensorValue, 0, 1023, 0, 255)); sensorvalue er inntak tölur 1 og 2 er inntakstölurnar sem er gert þannig að 
       fjarlegð þeirra er sambærileg fjarlægð tölu 3 og 4 sem er framleiðslu tölurnar og ástæðan 0-255 er að led tekur inn 
       8-bit 
-1. 1. 
+1. 1. [video download github restrictions](https://github.com/dagurfrodig/vesm-1/blob/master/Circuits%20Ultrasonic%20Distance%20Sensor%20_%20Tinkercad%20-%20Google%20Chrome%202020-05-04%2014-15-25.mp4)
    1. hversu lengi það bíður með að byrja
-1. 1. 
+1. 1. verkhlutfall er prosentan af pmw þegar það er 5v eða hátt tíðnin er hversu oft það er fullur cycle sv ef 
+      verkhlutfallið er 25 og tíðnin 1hz þá mundi merkið vera hátt í 0.25 sekundur og látt í 0.75 sekundur ef maður hækkar 
+      tíðnina upp í 10hz þá mundi merkið vera hátt í 0.025 sekundur og látt í 0.075 sekundur
+   1. hertz er mælt á bylgjum á secundu þar sem tíðni er hversu marga bylgjur fara yfir ákveðin stað á ákveðnum tíma svo 
+      ef bylgja fer yfir stað á háflri sekundu tíðnin er 2 á sekundu eða 2 hertz
