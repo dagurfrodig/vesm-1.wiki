@@ -5,8 +5,8 @@
    1. analog pinnar geta unnið sem digital pinnar plús lesið skynjara
    1. að skipta á milli 0v og 5v hversu lengi það er 5v er kallað pulse width þetta er notað til þess að fá analog með 
       digital
-1. 1. ![pushbutton](Pushbutton (Digital Input).png)
-   1. ljósið mundi vera alltaf á 
+![Pushbutton (Digital Input).png](Pushbutton (Digital Input).png)
+1. 1. ljósið mundi vera alltaf á 
    1. ef viðnámið er ekki þá er pin 2 ekki að skynja neitt svo rafmgns truflanir geta fiktað i pinnanum
    1. [youtube](https://youtu.be/Hw1Ps6mMObM)
 1. 1. adc breytir 10-bit 0-1023 í digital volt 0v-5v
